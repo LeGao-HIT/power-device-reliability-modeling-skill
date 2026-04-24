@@ -1,0 +1,3 @@
+display_name: Power Device Reliability Modeling
+short_description: Analyze power-device lifetime data with reliability models, censoring, and EoL interpretation.
+default_prompt: Analyze this power-device lifetime dataset using reliability modeling. Address failed versus censored samples, EoL criteria, model choice, key reliability quantities, limitations, and paper-ready interpretation.
